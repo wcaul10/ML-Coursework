@@ -1,0 +1,11 @@
+*.csv
+*.xls
+*.xlsx
+
+__pycache__/
+venv/
+*.pyc
+
+CW1_eval_script.py  
+
+!*.png
